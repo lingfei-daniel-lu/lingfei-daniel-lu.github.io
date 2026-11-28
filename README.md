@@ -13,6 +13,16 @@ bundle exec jekyll serve -l -H localhost
 
 Then open http://localhost:4000. A Dockerfile and `localhost.sh` are also available from the upstream template.
 
+## Updating the English CV
+
+Edit [the LaTeX source](_cv/CV_Lingfei_LU_RUC_Nov2026.tex). The [job-market CV](_cv/CV_Lingfei_LU_JobMarket_2026.tex) is archived separately. From the repository root, run this command once per editing session to rebuild the website PDF on each save (Ctrl+C stops it):
+
+```bash
+bash scripts/build_cv.sh --watch
+```
+
+For a single build, run `bash scripts/build_cv.sh`. Both commands use pdfLaTeX and latexmk with `-out2dir` support (tested with latexmk 4.86a). Commit and push the source and the generated `files/Lingfei_LU_CV.pdf` together to update the live CV.
+
 ## Site structure
 
 | Path | Content |

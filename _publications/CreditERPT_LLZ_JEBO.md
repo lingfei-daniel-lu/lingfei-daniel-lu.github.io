@@ -19,7 +19,7 @@ highlights: |-
   - In opposite, greater sourcing diversity of importers reduces import ERPT.
   - We develop a model of bilateral negotiation to rationalize empirical patterns.
 presentation: |-
-  - 2025* Young Economist Society (YES) Annual Conference, Hohhot, China
-  - 2024* Global Economic Order and Regional Cooperation conference at SUFE, Shanghai, China
-  - 2024 Australasian Trade Workshop (ATW), Christchurch, New Zealand
+  - 2025* Young Economist Society (YES) Annual Conference, Hohhot
+  - 2024* Global Economic Order and Regional Cooperation conference at SUFE, Shanghai
+  - 2024 Australasian Trade Workshop (ATW), Christchurch
 ---
